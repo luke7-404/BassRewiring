@@ -3,9 +3,9 @@
 ![image](Beforehand.jpg) ![image](Beforehand2.jpg)
 The first image is a frame from a video I recorded of myself back in March 23, 2026 and the second image is from December 25, 2025. On the Second image, I have highlighted the volume for the precision pickup (red arrows), volume for the jazz pickup (teal arrows), and the master volume (pink arrow).
 
-## Soldiering Job
-![image](SoldierBack.JPG) ![image](SoldierFront.JPG)
-These images show what the bass looked like after I had soldiered everything from my schematic. Wire colors in the top image:
+## Soldering Job
+![image](SolderBack.JPG) ![image](SolderFront.JPG)
+These images show what the bass looked like after I had soldered everything from my schematic. Wire colors in the top image:
 - White - Precision pickup hot
 - Yellow - Jazz pickup hot
 - Black - Signal hot
