@@ -18,9 +18,9 @@ From there, the hot line routes into the top layer of the stacked potentiometer 
 ### Parts
 | Part | Value | Purpose |
 |------|-------|---------|
-| Metric 3 Position Pickup Selector Toggle Switch | – | Pickup selection |
-| ALPHA 250k Potentiometer, Audio Taper, 6mm Solid-Shaft | A250k | Master Volume |
-| 250k Stacked Concentric Potentiometer, Metric Shafts | A250k, A250k | EQ - Bass/Treble Cut |
+| [Metric 3 Position Pickup Selector Toggle Switch](https://guitarrepairparts.com/collections/toggle-switches/products/wd-music-mslpb3w-metric-3-position-toggle-box-switch-for-les-paul-style-guitars-black-tip) | – | Pickup selection |
+| [ALPHA 250k Potentiometer, Audio Taper, 6mm Solid-Shaft](https://guitarrepairparts.com/products/alpha-250k-potentiometer-audio-taper-6mm-solid-shaft?_pos=1&_sid=c9381761b&_ss=r) | A250k | Master Volume |
+| [250k Stacked Concentric Potentiometer, Metric Shafts](https://guitarrepairparts.com/products/wd-250k-stacked-concentric-potentiometer-metric-shafts?_pos=1&_sid=0d634433f&_ss=r&_su_rec=NW5jfHAEkgMkt-rMGEhKsAiyqI93cVroD_cJIlTfG371u7XEYCWPDdh36PSi5X6gyQe-ub85j0LWwUQKqfN4v7XlYoxo2_nzG8d_X48Uj46J2ch283LoIWsZktluKLnrQ3AP2XCW-Rlr4SYpkJBALZfC5KgFb2RWwOG_7M6YRkxr9uinS36z_gwozfXT6RDbZWvoi0K2A91jA22EvT7PtstUGdv0ydThW2H-UPVnuRel1yN8pti-NpO0ZtBwgtT_802G642a3giu6Ek7GRwll9yX0MbDKqRZfgMehse9AM2H6feOkRApmPXoDpBTu0A5mT5JQOmG2Yyw6Q06owHxVZScLyLV75FVqdxIPXYearTyhaZcKjBveXpROdy0GHx7K5-58z8OVCPQH5laOg&_su_rec_id=f6aadd3e-e1c9-4829-b814-422d817e9e0a-1797326497) | A250k, A250k | EQ - Bass/Treble Cut |
 
 ## Designing the knobs
 Measured shaft dimensions with calipers, then iterated.
@@ -35,13 +35,17 @@ Measured shaft dimensions with calipers, then iterated.
 | Dual V2 | dual-stack | Lower shaft diameter -> 8.15mm | Snug fit -> Final |
 
 ## What I learned
-From this project I was able to experience a full engineering process, from problem -> ideation -> iteration -> solution. I also learned how to solder and going from a 3D model to a 3D-printed rendition.
+From this project I was able to experience a full engineering process, from problem -> ideation -> iteration -> solution. I also learned how to soldier and going from a 3D model to a 3D-printed rendition.
 
 ---
 ## File Directory
- - #### ![Cad](cad/)
+ - #### [Cad](cad/)
     - Contains all version files for each Knob iteration for both types of knobs
- - #### ![Circuit](circuit/)
+ - #### [Circuit](circuit/)
     - Contains the images of the original TRBX174 circuit, my circuit, and the DIY editor file that I used to make the schematic
- - #### ![Images](images/)
+ - #### [Images](images/)
     - Has all of the images I took during the making of the knobs
+
+---
+## To Do:
+There are two more things that this project requires. The first of which is to change the stock pickups with the Seymour Duncan Quarter Pound PJ set. This is so I can have an initial louder sound and get more out of the toggle switch and EQ than my current pickups provides. The second task is to fully update this repo with all of the details of this project :). 
